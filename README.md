@@ -1,3 +1,6 @@
+# New updated repo 2026 [https://github.com/KeyboardHoarders/zmk-config-sofle60](https://github.com/KeyboardHoarders/zmk-config-sofle60)
+
+
 # Store pages:
 keyboard-hoarders.com and keyboardhoarders.etsy.com
 ## Customize keymap guide:
