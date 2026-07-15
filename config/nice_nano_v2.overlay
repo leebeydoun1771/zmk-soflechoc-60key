@@ -1,0 +1,11 @@
+/*
+ * The sofle shield's nice_nano_v2 board overlay enables an spi3/WS2812
+ * underglow peripheral on P0.06 (pro_micro pin 1), which is the same
+ * physical pin nice_view_adapter uses as the nice!view's CS line. Since
+ * underglow isn't used here (CONFIG_ZMK_RGB_UNDERGLOW is unset), disable
+ * it so it stops fighting nice_view_adapter for that pin.
+ */
+
+&spi3 {
+    status = "disabled";
+};
